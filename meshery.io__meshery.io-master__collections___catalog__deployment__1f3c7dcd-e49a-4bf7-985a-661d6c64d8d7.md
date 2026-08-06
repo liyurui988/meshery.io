@@ -11,7 +11,7 @@ compatibility:
 patternId: 1f3c7dcd-e49a-4bf7-985a-661d6c64d8d7
 image: /assets/images/logos/service-mesh-pattern.svg
 patternInfo: |
-  This is a sample desgin used for exploring kubernetes deployment and service
+  Sample Nginx Kubernetes Deployment pattern to learn fundamental Kubernetes deployment configurations for Nginx workloads.
 patternCaveats: |
   No caveats. Free to reuses and distribute
 permalink: catalog/deployment/doks-nginx-deployment-1f3c7dcd-e49a-4bf7-985a-661d6c64d8d7.html
